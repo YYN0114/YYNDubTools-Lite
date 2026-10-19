@@ -82,10 +82,6 @@
 | [Rust版使用手册-EN.md](Rust版使用手册-EN.md) | English | Rust edition v1.2.1 (Advanced / Developer) |
 | [版本功能对照表.md](版本功能对照表.md) | 中文 | Lite / 高级 / 开发者 三版本对照 |
 | [版本功能对照表-EN.md](版本功能对照表-EN.md) | English | Lite / Advanced / Developer comparison |
-| [操作手册.md](操作手册.md) | 中文 | 本地 AI 汉化环境（ComfyUI + IndexTTS / 图片汉化） |
-| [操作手册-EN.md](操作手册-EN.md) | English | Local AI localization environment |
-| [需要你下载.md](需要你下载.md) | 中文 | 模型下载与归位清单 |
-| [需要你下载-EN.md](需要你下载-EN.md) | English | Model download checklist |
 
 ## 许可
 
@@ -185,8 +181,6 @@ Full instructions: **[User Manual](使用说明-EN.md)**.
 | [User Manual](使用说明-EN.md) | Lite (this repository) |
 | [Rust edition manual](Rust版使用手册-EN.md) | Y's Batch Toolkit, Rust edition v1.2.1 (Advanced / Developer) |
 | [Feature comparison](版本功能对照表-EN.md) | Lite / Advanced / Developer |
-| [Setup manual](操作手册-EN.md) | Local AI localization environment (ComfyUI + IndexTTS / image localization) |
-| [Model download checklist](需要你下载-EN.md) | Model download and placement |
 
 ### License
 
